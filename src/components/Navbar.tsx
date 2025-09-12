@@ -20,9 +20,9 @@ export const Navbar: React.FC<NavbarProps> = ({ isOpen, onClose }) => {
   const handleBack = () => setActiveMenu(null);
 
   return (
-    <div className="fixed inset-0 bg-white z-50 flex flex-col p-6 overflow-y-auto">
+  <div className="fixed inset-0 bg-white z-50 flex flex-col px-8 py-8 overflow-y-auto">
       {/* Header with close button */}
-      <div className="flex justify-between items-center mb-8">
+  <div className="flex justify-between items-center mb-10">
         <span className="text-xl font-bold">ElevenLabs</span>
         <button onClick={onClose}>
           <X className="w-6 h-6" />
@@ -31,18 +31,18 @@ export const Navbar: React.FC<NavbarProps> = ({ isOpen, onClose }) => {
 
       {/* If no active submenu → show main links */}
       {!activeMenu && (
-        <div className="flex flex-col space-y-6 text-lg font-medium">
+        <div className="flex flex-col space-y-7 text-lg font-medium">
           <button
             className="flex justify-between items-center"
             onClick={() => setActiveMenu("creative")}
           >
-            Creative Platform <ChevronRight size={18} />
+          Creative Platform <ChevronRight size={18} />
           </button>
           <button
             className="flex justify-between items-center"
             onClick={() => setActiveMenu("agents")}
           >
-            Agents Platform <ChevronRight size={18} />
+          Agents Platform <ChevronRight size={18} />
           </button>
           <button
             className="flex justify-between items-center"
@@ -81,9 +81,9 @@ export const Navbar: React.FC<NavbarProps> = ({ isOpen, onClose }) => {
 
       {/* Bottom Auth Buttons (only on root menu) */}
       {!activeMenu && (
-        <div className="mt-auto flex justify-between items-center">
-          <button className="text-gray-700">Log in</button>
-          <button className="px-6 py-2 bg-black text-white rounded-full">
+        <div className="mt-auto flex justify-between items-center pt-8">
+          <button className="text-gray-700 text-base">Log in</button>
+          <button className="px-7 py-2 bg-black text-white rounded-full text-base font-semibold">
             Sign up
           </button>
         </div>

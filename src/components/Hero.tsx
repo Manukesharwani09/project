@@ -2,25 +2,21 @@ import React from "react";
 
 export const Hero: React.FC = () => {
   return (
-    <section className="bg-white pt-28 px-6 w-full">
-      <div className="w-full text-center">
-        <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+    <section className="bg-white pt-24 md:pt-32 px-4 w-full">
+      <div className="w-full flex flex-col items-center justify-center text-center">
+        <p className="text-lg md:text-xl text-black font-normal mb-6 max-w-2xl mx-auto leading-snug mt-2 md:mt-4">
+          AI voice models and products powering millions of developers, creators, and enterprises. From low-latency conversational agents to the leading AI voice generator for voiceovers and audiobooks.
+        </p>
+        <h1 className="text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] font-waldenburg font-normal text-black mb-8 leading-[1.1]">
           The most realistic voice AI platform
         </h1>
-
-        <p className="text-xl text-gray-600 mb-10 leading-relaxed">
-          AI voice models and products powering millions of developers,
-          creators, and enterprises. From low-latency conversational agents to
-          the leading AI voice generator for voiceovers and audiobooks.
-        </p>
-
-        <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
-          <button className="bg-black text-white font-semibold px-8 py-3 rounded-full hover:bg-gray-800 transition-colors">
+        <div className="flex flex-wrap gap-4 justify-center items-center mt-2 mb-2">
+          <a href="#" className="inline-flex items-center justify-center whitespace-nowrap rounded-full px-8 py-3 font-semibold text-white bg-black hover:bg-gray-900 transition-colors text-base md:text-lg shadow-none">
             SIGN UP
-          </button>
-          <button className="bg-gray-100 text-black font-semibold px-8 py-3 rounded-full hover:bg-gray-200 transition-colors">
+          </a>
+          <a href="#" className="inline-flex items-center justify-center whitespace-nowrap rounded-full px-8 py-3 font-semibold text-black bg-[#F2F2F2] hover:bg-gray-200 transition-colors text-base md:text-lg shadow-none">
             CONTACT SALES
-          </button>
+          </a>
         </div>
       </div>
     </section>
