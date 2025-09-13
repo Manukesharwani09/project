@@ -171,7 +171,7 @@ const API_URL = "http://localhost:3001";
           )}
 
           {/* Demo Text */}
-          <div className="bg-white rounded-xl p-6 mb-6 shadow-sm border">
+          <div className="bg-white rounded-xl p-6 mb-6 shadow-sm border" style={{overflow: 'hidden'}}>
             <p className="text-lg leading-relaxed text-gray-800">
               {demoText.map((span, index) => (
                 <span
@@ -227,7 +227,7 @@ const API_URL = "http://localhost:3001";
               </button>
 
               {isLanguageDropdownOpen && (
-                <div className="absolute top-full left-0 mt-1 w-48 bg-white border border-gray-200 rounded-lg shadow-lg z-10 max-h-64 overflow-y-auto">
+                <div className="absolute bottom-full left-0 mb-1 w-48 bg-white border border-gray-200 rounded-lg shadow-lg z-10 max-h-64 overflow-y-auto">
                   {languages.map((language) => (
                     <button
                       key={language.code}
