@@ -50,10 +50,10 @@ export const FeatureTabs: React.FC = () => {
   };
 
   return (
-    <section className="bg-gray-50 py-8 px-6 ">
-      <div className="max-w-6xl mx-auto">
+  <section className="bg-gray-50 py-6 px-2 sm:px-4 md:px-6 overflow-x-hidden">
+      <div className="w-full max-w-6xl mx-auto">
         {/* Tabs */}
-        <div className="relative mb-6">
+  <div className="relative mb-6">
           {/* Floating scroll left button */}
           <button
             type="button"
@@ -66,8 +66,8 @@ export const FeatureTabs: React.FC = () => {
           </button>
           <div
             ref={tabRowRef}
-            className="scrollbar-hide flex gap-3 overflow-x-auto px-2 whitespace-nowrap"
-            style={{ WebkitOverflowScrolling: 'touch' }}
+            className="scrollbar-hide flex gap-3 overflow-x-auto px-2 whitespace-nowrap w-full max-w-full"
+            style={{ WebkitOverflowScrolling: 'touch', minWidth: 0 }}
           >
             {tabs.map((tab) => (
               <button
